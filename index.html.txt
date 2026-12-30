@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+  <head> 
+  <meta charset="UTF-8"/>
+  <title>Technical Documentation Page</title>
+  <link rel=stylesheet href=styles.css>
+  </head>
+  <body>
+<main id=main-doc> 
+<section class=main-section id="Documentation_Project"> 
+<header><h3>Documentation Project</h3></header>
+<p>it is the documentation project</p>
+<p>it is the documentation project's paragraph</p>
+<code> </code>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+
+</section>
+
+<section class=main-section id="Project"> 
+<header><h3>Project</h3></header>
+<p>it is the project section</p>
+<p>it is the project's paragraph</p>
+<code> </code>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+
+</section>
+
+<section class=main-section id="Documentation"> 
+<header><h3>Documentation</h3></header>
+<p>this is a document</p>
+  <p>and this is a paragraph</p>
+<code> </code>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+
+</section>
+
+<section class=main-section id="Experience"> 
+<header> <h3>Experience</h3></header>
+<p>this is an experience document</p>
+  <p>and this is a paragraph about experience</p>
+<code> </code>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+
+</section>
+<section class=main-section id="Information"> 
+<header><h3>Information</h3></header>
+<p>that's information paragraph</p>
+<p>that's information paragraph</p>
+<code> </code>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+<li> </li>
+</section>
+<nav id=navbar>
+  <header><h4>Navigations</h4></header>
+  <a class=nav-link href="#Documentation_Project">Documentation Project</a>
+
+  <a class=nav-link href="#Project">Project</a>
+ 
+  <a class=nav-link href="#Documentation">Documentation </a>
+ 
+  <a class=nav-link href="#Experience">Experience</a>
+
+
+  <a class=nav-link href="#Information">Information</a>
+   
+  </main>
+
+
+
+
+  
+  
+   </body>
+   </html>
